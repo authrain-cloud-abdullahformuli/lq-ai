@@ -569,7 +569,7 @@ services:
   ollama:
     # Digest-pinned: `latest` alone is not reproducible. Bump the digest
     # deliberately (re-resolve `ollama/ollama:latest`) rather than drifting.
-    image: ollama/ollama:latest@sha256:f1a705f2bd113fb8d15f85f7c217f0dc5f6bebda6b0cc42b82c3ad165ffcb9dc
+    image: ollama/ollama:latest@sha256:668c3d617fb5909328accbb74eb435e2fde5573a6b8227636c6d90fa0abf52b5
     profiles: ["local"]
     restart: unless-stopped
     volumes:
